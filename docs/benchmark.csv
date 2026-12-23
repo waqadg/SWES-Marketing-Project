@@ -1,0 +1,11 @@
+company,score,classification,outcome,completed,seconds
+Demo Alpha Auto Works,89,Interested,Simulated · meeting,True,0.333
+Demo Loom Textile Mill,97,No response,Simulated · followup,True,0.33
+Demo Metalcraft Engineering,87,Pricing / management,Escalated to management — no commitments,True,0.4925
+Demo Pack Paper Products,97,Not interested,Closed — not interested,True,0.3774
+Demo Bright Electronics,65,Opt-out,Opted out — no further outreach,True,0.2093
+Demo Fresh Food Plant,77,More information,Simulated · followup,True,0.3624
+Demo Pharma Labs,77,Interested,Simulated · meeting,True,0.2361
+Demo Polymer Industries,70,No response,Simulated · followup,True,0.216
+Demo Build Materials,77,Not interested,Closed — not interested,True,0.1535
+Demo General Manufacturing,45,N/A — contact unavailable,Needs human contact / hazardous waste review,True,0.0618

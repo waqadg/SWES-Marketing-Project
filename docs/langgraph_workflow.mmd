@@ -1,0 +1,49 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	supervisor(supervisor)
+	discovery(discovery)
+	research(research)
+	decision_maker(decision_maker)
+	qualification(qualification)
+	outreach(outreach)
+	approval(approval)
+	execute(execute)
+	communication(communication)
+	meeting(meeting)
+	crm(crm)
+	followup(followup)
+	regenerate(regenerate)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> supervisor;
+	approval --> supervisor;
+	communication --> supervisor;
+	decision_maker --> supervisor;
+	discovery --> supervisor;
+	execute --> supervisor;
+	followup --> supervisor;
+	meeting --> supervisor;
+	outreach --> supervisor;
+	qualification --> supervisor;
+	regenerate --> supervisor;
+	research --> supervisor;
+	supervisor -.-> approval;
+	supervisor -.-> communication;
+	supervisor -.-> crm;
+	supervisor -.-> decision_maker;
+	supervisor -.-> discovery;
+	supervisor -.-> execute;
+	supervisor -.-> followup;
+	supervisor -.-> meeting;
+	supervisor -.-> outreach;
+	supervisor -.-> qualification;
+	supervisor -.-> regenerate;
+	supervisor -.-> research;
+	crm --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc

@@ -1,0 +1,11 @@
+company,industry,city,contact_role,email,source_url,waste_evidence,quantity_kg,buy_rate,sell_rate,transport,handling,processing,frequency,distance_km,authorized
+Demo Alpha Auto Works,Automotive,Lahore,Procurement Manager,alpha@example.invalid,https://example.invalid/demo-alpha,Simulated metal scrap and used oil,1000,480,620,15000,5000,5000,Monthly,15,yes
+Demo Loom Textile Mill,Textile,Lahore,EHS Manager,loom@example.invalid,https://example.invalid/demo-loom,Simulated textile offcuts and cardboard,4000,20,42,18000,9000,4000,Monthly,22,yes
+Demo Metalcraft Engineering,Engineering,Sheikhupura,Plant Manager,metal@example.invalid,https://example.invalid/demo-metal,Simulated steel and machinery scrap,8000,95,120,35000,10000,5000,Weekly,45,yes
+Demo Pack Paper Products,Packaging,Lahore,Administration Manager,pack@example.invalid,https://example.invalid/demo-pack,Simulated cardboard and plastic,6500,18,32,22000,7500,3500,Monthly,12,yes
+Demo Bright Electronics,Electronics,Kasur,Maintenance Manager,bright@example.invalid,https://example.invalid/demo-bright,Simulated electronic waste and batteries,,,,,,,Quarterly,55,yes
+Demo Fresh Food Plant,Food processing,Lahore,Supply Chain Manager,fresh@example.invalid,https://example.invalid/demo-fresh,Simulated plastic and organic residues,2000,12,20,14000,8000,5000,Monthly,18,yes
+Demo Pharma Labs,Pharmaceutical,Lahore,EHS Manager,pharma@example.invalid,https://example.invalid/demo-pharma,Simulated chemical waste,,,,,,,Monthly,10,yes
+Demo Polymer Industries,Chemical,Faisalabad,Environmental Manager,polymer@example.invalid,https://example.invalid/demo-polymer,Simulated plastic and chemical waste,,,,,,,Weekly,145,yes
+Demo Build Materials,Construction,Gujranwala,Director,build@example.invalid,https://example.invalid/demo-build,Simulated ferrous scrap and paper,3000,70,92,30000,8000,3000,Quarterly,80,yes
+Demo General Manufacturing,Manufacturing,Lahore,, ,https://example.invalid/demo-general,Simulated general recyclables,,,,,,,,,no
